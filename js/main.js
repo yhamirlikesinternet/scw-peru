@@ -77,15 +77,23 @@
     store.setItem('scw-seen', '1');
     document.body.classList.add('lock');
     const n = $('#loader-n'), bar = $('#loader-bar'), t0 = performance.now(), dur = 2600;
-    const step = now => {
-      const p = Math.min((now - t0) / dur, 1), v = Math.round(100 * (1 - Math.pow(1 - p, 3)));
-      n.textContent = v; bar.style.width = v + '%';
-      if (p < 1) return requestAnimationFrame(step);
+    let done = false;
+    const finish = () => {
+      if (done) return; done = true;
       L.classList.add('is-done');
       setTimeout(ready, 500);
       setTimeout(() => L.remove(), 1400);
     };
+    const step = now => {
+      const p = Math.min((now - t0) / dur, 1), v = Math.round(100 * (1 - Math.pow(1 - p, 3)));
+      n.textContent = v; bar.style.width = v + '%';
+      if (p < 1) return requestAnimationFrame(step);
+      finish();
+    };
     requestAnimationFrame(step);
+    /* red de seguridad: si la pestaña está en segundo plano, rAF se pausa y el loader no terminaría nunca */
+    setTimeout(finish, dur + 1200);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && performance.now() - t0 > dur) finish(); });
   } else {
     L && L.remove();
     if (arrived && !reduce) {
