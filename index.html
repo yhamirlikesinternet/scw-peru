@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SCW Perú | Submission Catch Wrestling</title>
+<meta name="description" content="Submission Catch Wrestling (SCW): lucha, derribo y sumisión. Conoce el deporte y las escuelas afiliadas en Perú.">
+<link rel="icon" href="img/logo-scw.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js','force-motion') /* animaciones siempre activas; quita 'force-motion' para respetar "reducir movimiento" de Windows */</script>
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+<div class="curtain" id="curtain" aria-hidden="true"><img src="img/logo-scw.png" alt=""></div>
+<div class="loader" id="loader" aria-hidden="true"><div class="loader__in">
+  <img class="loader__logo" src="img/logo-scw.png" alt="" width="190" height="190">
+  <p class="loader__t">Cargando <b id="loader-n">0</b>%</p>
+  <div class="loader__bar"><i id="loader-bar"></i></div>
+</div></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a href="index.html" class="brand" aria-label="SCW Perú, inicio"><img src="img/logo-scw.png" alt="Logo SCW"><span>SCW Perú</span></a>
+    <nav class="nav__links" id="menu" aria-label="Principal">
+      <a href="index.html" class="on">Inicio</a>
+      <a href="index.html#quienes">Quiénes somos</a>
+      <a href="escuelas.html">Escuelas</a>
+      <a href="graduados.html">Graduados</a>
+      <a href="eventos.html">Eventos</a>
+      <a href="escuelas.html" class="btn"><span>Dónde entrenar</span> <span class="arr">→</span></a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="kicker reveal">Asociación Peruana · Lima</p>
+      <h1 data-split>Submission <span class="out">Catch</span> Wrestling</h1>
+      <p class="lead reveal" style="--d:.5s">Lucha de pie y de suelo, fluyendo como una sola. Un objetivo: la sumisión, desde cualquier posición.</p>
+      <div class="hero__cta reveal" style="--d:.65s">
+        <a href="escuelas.html" class="btn"><span>Escuelas afiliadas</span> <span class="arr">→</span></a>
+        <a href="#quienes" class="btn btn--line"><span>Qué es el SCW</span> <span class="arr">↓</span></a>
+      </div>
+      <ul class="facts reveal" style="--d:.8s">
+        <li><b>0</b><span>Pin · solo sumisión</span></li>
+        <li><b>10</b><span>Cinturones negros</span></li>
+        <li><b>1</b><span>Escuela en Lima</span></li>
+      </ul>
+    </div>
+    <div class="collage reveal" style="--d:.3s">
+      <div class="frame-r"></div>
+      <figure class="c1"><img src="https://images.unsplash.com/photo-1541337082051-5959dbb57d5d?auto=format&fit=crop&w=900&q=75" alt="Luchadores en el tatami" loading="lazy" data-speed="-.05" fetchpriority="high"></figure>
+      <figure class="c2"><img src="https://images.unsplash.com/photo-1764908912202-13722497d22e?auto=format&fit=crop&w=600&q=75" alt="Lucha en tapete rojo" loading="lazy" data-speed=".07"></figure>
+      <figure class="c3"><img src="https://images.unsplash.com/photo-1780476870868-d0e04e940c62?auto=format&fit=crop&w=700&q=75" alt="Agarre de pie" loading="lazy" data-speed="-.07"></figure>
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#c" textLength="500">SCW PERÚ • SUBMISSION CATCH WRESTLING •</textPath></text></svg>
+        <img src="img/logo-scw.png" alt="">
+      </div>
+      <span class="sticker">Sin pin · solo sumisión</span>
+    </div>
+  </div>
+  <div class="scroll" aria-hidden="true"></div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__row"><div class="marquee__track"><span>Lucha olímpica</span><i>✦</i><span>Jiujitsu brasileño</span><i>✦</i><span>Catch wrestling</span><i>✦</i><span>Sumisión</span><i>✦</i><span>Lucha olímpica</span><i>✦</i><span>Jiujitsu brasileño</span><i>✦</i><span>Catch wrestling</span><i>✦</i><span>Sumisión</span><i>✦</i></div></div>
+  <div class="marquee__row marquee__row--b"><div class="marquee__track"><span>De pie</span><i>✦</i><span>En el suelo</span><i>✦</i><span>Arriba</span><i>✦</i><span>Abajo</span><i>✦</i><span>De pie</span><i>✦</i><span>En el suelo</span><i>✦</i><span>Arriba</span><i>✦</i><span>Abajo</span><i>✦</i></div></div>
+</div>
+
+<section class="sec" id="quienes">
+  <div class="wrap split">
+    <div class="photo-wrap reveal">
+      <div class="photo"><img src="https://images.unsplash.com/photo-1780476870650-5f5ef733c78e?auto=format&fit=crop&w=1000&q=75" alt="Dos luchadores forcejeando en el tatami" loading="lazy" data-speed="-.08"></div>
+      <div class="tag"><small>Perú</small>Lima · Rímac</div>
+    </div>
+    <div>
+      <p class="kicker reveal">Quiénes somos</p>
+      <h2 data-split>Un deporte de <em>derribo</em> y sumisión</h2>
+      <p class="reveal" style="--d:.2s">El <strong>Submission Catch Wrestling (SCW)</strong> combina la lucha olímpica con el Jiujitsu Brasileño y otras artes marciales de derribo. Es una versión sin “pin” del Catch Wrestling, creada por la World Submission Wrestling Federation (WSWF).</p>
+      <p class="reveal" style="--d:.28s">Esta página existe para que más peruanos conozcan el deporte y sus escuelas afiliadas. Su principal referente en el país es <strong>Johnny Iwasaki</strong>, peleador y luchador peruano, cinturón negro de SCW, que dirige <strong>Máximos Combat Club</strong> en el Rímac.</p>
+      <div class="stats reveal" style="--d:.36s">
+        <div><b data-count="10">0</b><span>Cinturones negros</span></div>
+        <div><b data-count="10">0</b><span>Leyendas</span></div>
+        <div><b data-count="1">0</b><span>Escuela afiliada</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec paper" id="filosofia">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker reveal">Filosofía</p>
+      <h2 data-split>La sumisión es <em>la meta</em></h2>
+      <p class="lead reveal" style="--d:.2s">En el SCW, llevar el combate al suelo y mantenerlo ahí, evitar caer y volver a ponerse de pie son habilidades fundamentales, no complementarias.</p>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><div class="step__photo"><img src="https://images.unsplash.com/photo-1764908912212-6abccb7df9e0?auto=format&fit=crop&w=800&q=75" alt="Luchadores en el suelo" loading="lazy" class="pimg"><span class="step__n">01</span></div><div class="step__body"><h3>Sumisión desde cualquier lugar</h3><p>Se puede finalizar desde cualquier agarre, de pie o en el suelo, arriba o abajo. Arriba se domina sin exponerse a una sumisión.</p></div></li>
+      <li class="step reveal" style="--d:.1s"><div class="step__photo"><img src="https://images.unsplash.com/photo-1770772858570-d424034311e0?auto=format&fit=crop&w=800&q=75" alt="Lucha en la lona" loading="lazy" class="pimg"><span class="step__n">02</span></div><div class="step__body"><h3>Evitar el pin, volver a pararse</h3><p>Se prefieren guardias que permitan usar lucha: arrastres de brazo, single, low single y doble pierna, con tu centro de gravedad bajo el del rival.</p></div></li>
+      <li class="step reveal" style="--d:.2s"><div class="step__photo"><img src="https://images.unsplash.com/photo-1782849159378-a068078370bf?auto=format&fit=crop&w=800&q=75" alt="Atletas forcejeando" loading="lazy" class="pimg"><span class="step__n">03</span></div><div class="step__body"><h3>Combate situacional</h3><p>Se entrena desde abajo para defender y atacar, siempre buscando regresar de pie. La lucha de pie y de suelo fluyen como una sola.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="banner dark">
+  <img src="https://images.unsplash.com/photo-1736723212593-2183d03535df?auto=format&fit=crop&w=1800&q=75" alt="Combate de lucha con público" loading="lazy" data-speed="-.12">
+  <div class="banner__in wrap reveal">
+    <h2>De pie. <span class="out">En el suelo.</span><br>Hasta la <em>sumisión.</em></h2>
+    <span class="sub">Submission Catch Wrestling</span>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap cols">
+    <div>
+      <p class="kicker reveal">Cinturones negros</p>
+      <h2 data-split>Quienes <em>enseñan</em> el SCW</h2>
+      <p class="lead reveal" style="--d:.2s">El currículo lo armaron cinturones negros de SAW, Judo y Jiujitsu sobre la base del Catch Wrestling, con elementos técnicos y marciales adicionales.</p>
+      <ul class="list reveal" style="--d:.3s"><li class="top"><span>Johnny Iwasaki</span><small><b>PERÚ</b> 1.er grado</small></li><li><span><span class="n">02</span>Chris Crossan</span><small>Reino Unido</small></li><li><span><span class="n">03</span>Troy Manning</span><small>Australia · 4.º grado</small></li><li><span><span class="n">04</span>Jay Pages</span><small>EE. UU. · 3.er grado</small></li><li><span><span class="n">05</span>Gilbert Olivas</span><small>EE. UU.</small></li><li><span><span class="n">06</span>Allen Chambers</span><small>EE. UU.</small></li><li><span><span class="n">07</span>Luis Ciraiz</span><small>Guatemala · 3.er grado</small></li><li><span><span class="n">08</span>Scott Chiriboga</span><small>EE. UU.</small></li><li><span><span class="n">09</span>Andrew Turbay</span><small>EE. UU.</small></li><li><span><span class="n">10</span>Garry Kewish</span><small>Australia</small></li></ul>
+      <a href="graduados.html" class="btn btn--line reveal" style="margin-top:1.6rem"><span>Ver graduados</span> <span class="arr">→</span></a>
+    </div>
+    <div>
+      <p class="kicker reveal">Historia</p>
+      <h2 data-split>Leyendas del <em>catch</em></h2>
+      <p class="lead reveal" style="--d:.2s">Los luchadores que dieron forma al arte en el que se basa el SCW.</p>
+      <ul class="list reveal" style="--d:.3s"><li><a href="https://submissionwrestlingarts.com/catch-wrestling-legends/farmer-burns" target="_blank" rel="noopener"><span><span class="n">01</span>Martin “Farmer” Burns</span><small>Ver ↗</small></a></li><li><a href="https://submissionwrestlingarts.com/catch-wrestling-legends/billy-robinson" target="_blank" rel="noopener"><span><span class="n">02</span>Billy Robinson</span><small>Ver ↗</small></a></li><li><a href="https://submissionwrestlingarts.com/catch-wrestling-legends/karl-gotch" target="_blank" rel="noopener"><span><span class="n">03</span>Karl Gotch</span><small>Ver ↗</small></a></li><li><a href="https://submissionwrestlingarts.com/catch-wrestling-legends/ad-santel" target="_blank" rel="noopener"><span><span class="n">04</span>Ad Santel</span><small>Ver ↗</small></a></li><li><a href="https://submissionwrestlingarts.com/catch-wrestling-legends/frank-gotch" target="_blank" rel="noopener"><span><span class="n">05</span>Frank Gotch</span><small>Ver ↗</small></a></li><li><a href="https://submissionwrestlingarts.com/catch-wrestling-legends/evan-lewis/" target="_blank" rel="noopener"><span><span class="n">06</span>Evan “Strangler” Lewis</span><small>Ver ↗</small></a></li><li><a href="https://submissionwrestlingarts.com/catch-wrestling-legends/euclydes-hatem" target="_blank" rel="noopener"><span><span class="n">07</span>Euclydes Hatem</span><small>Ver ↗</small></a></li><li><a href="https://submissionwrestlingarts.com/catch-wrestling-legends/hidetaka-aso" target="_blank" rel="noopener"><span><span class="n">08</span>Hidetaka Aso</span><small>Ver ↗</small></a></li><li><a href="https://submissionwrestlingarts.com/catch-wrestling-legends/karol-nowina" target="_blank" rel="noopener"><span><span class="n">09</span>Karol Nowina</span><small>Ver ↗</small></a></li><li><a href="https://submissionwrestlingarts.com/catch-wrestling-legends/ben-roller-dr" target="_blank" rel="noopener"><span><span class="n">10</span>Dr. Ben Roller</span><small>Ver ↗</small></a></li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--gal paper">
+  <div class="wrap head">
+    <p class="kicker reveal">En acción</p>
+    <h2 data-split>Sudor, técnica y <em>tatami</em></h2>
+  </div>
+  <div class="rail" data-dir="-1"><div class="rail__row"><figure><img src="https://images.unsplash.com/photo-1541337082051-5959dbb57d5d?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1770772858570-d424034311e0?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1542468019-550cb643a5e3?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1780476870650-5f5ef733c78e?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1780476870847-1023657f91cb?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1764908912212-6abccb7df9e0?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1764908912202-13722497d22e?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1782849159378-a068078370bf?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure></div></div>
+  <div class="rail" data-dir="1"><div class="rail__row"><figure><img src="https://images.unsplash.com/photo-1611077479643-5b3c01381f9e?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1773289338147-2dcb492f14df?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1682545888368-587f56efd06e?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1770772670002-0f4247fd3000?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1585537884613-1a9bcd024983?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1599677099934-d3c4e07056d9?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1764908912127-885314cb5c21?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure><figure><img src="https://images.unsplash.com/photo-1783942767599-4ea5f8f742b7?auto=format&fit=crop&w=700&q=75" alt="" loading="lazy" ></figure></div></div>
+</section>
+
+<section class="sec cta">
+  <div class="wrap">
+    <p class="kicker reveal" style="justify-content:center">Entrena con nosotros</p>
+    <h2 data-split>Sube al <span class="out">tatami</span></h2>
+    <p class="lead reveal" style="--d:.2s">Conoce dónde practicar Submission Catch Wrestling en el Perú.</p>
+    <a href="escuelas.html" class="btn reveal" style="--d:.3s"><span>Ver escuelas afiliadas</span> <span class="arr">→</span></a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer__big">Rendirse<em>.</em><br>Nunca<em>.</em></p>
+    <div class="footer__in">
+      <a href="index.html" class="brand" aria-label="Inicio"><img src="img/logo-scw.png" alt=""><span>SCW Perú</span></a>
+      <nav><a href="index.html">Inicio</a><a href="index.html#quienes">Quiénes somos</a><a href="escuelas.html">Escuelas</a><a href="graduados.html">Graduados</a><a href="eventos.html">Eventos</a></nav>
+      <p>Asociación Peruana de<br>Submission Catch Wrestling</p>
+      <a href="https://www.instagram.com/mccperuoficial/" target="_blank" rel="noopener">Instagram MCC ↗</a>
+    </div>
+    <p class="footer__copy">© 2026 SCW Perú · Prototipo de diseño · Fotos de <a href="https://unsplash.com" target="_blank" rel="noopener" style="font-size:inherit;letter-spacing:0;text-transform:none">Unsplash</a> · Información del deporte: submissionwrestlingarts.com</p>
+  </div>
+</footer>
+<script src="js/main.js?v=2"></script>
+</body>
+</html>
